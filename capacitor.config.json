@@ -1,0 +1,8 @@
+{
+  "appId": "com.saffronglow.app",
+  "appName": "Saffron Glow",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
